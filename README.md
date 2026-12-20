@@ -22,3 +22,10 @@ baseFee
 entryFee
 bundleSize
 coinsText
+
+tools & technologies 
+Visual Studio Code (VS Code) – Code editor
+JavaScript – Programming language
+Node.js – JavaScript runtime environment
+Terminal (PowerShell) – Running JavaScript files
+GitHub – Project repository
